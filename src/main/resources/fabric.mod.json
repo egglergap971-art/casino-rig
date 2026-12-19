@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "casinorig",
+  "version": "${version}",
+  "name": "Casino Rig",
+  "description": "Look at a dispenser or dropper, press G, and choose which item it drops next. For your own single-player casino.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.casinorig.CasinoRig"],
+    "client": ["com.casinorig.CasinoRigClient"]
+  },
+  "mixins": ["casinorig.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
